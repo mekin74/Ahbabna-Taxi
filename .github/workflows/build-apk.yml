@@ -12,7 +12,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Unzip app code
-        run: unzip -o ahbabna-taxi-android-v2.zip
+        run: unzip -o ahbabna-taxi-android-v3.zip
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
